@@ -94,7 +94,7 @@ Dongping Chen\*, Ruoxi Chen\*, Shu Pu\*, Zhaoyi Liu\*, **Yanru Wu\***, Caixi Che
 
 ## The Impact of Large Language Models in Academia: From Writing to Speaking
 
-Mingmeng Geng, Caixi Chen, **Yanru Wu**, Yao Wan, Pan Zhou, Dongping Chen
+Mingmeng Geng\*, Caixi Chen\*, **Yanru Wu\***, Yao Wan, Pan Zhou, Dongping Chen
 
 <div class="paper-venue">Findings of the Association for Computational Linguistics (ACL), 2025</div>
 
