@@ -100,7 +100,7 @@ Mingmeng Geng\*, Caixi Chen\*, **Yanru Wu\***, Yao Wan, Pan Zhou, Dongping Chen
 
 <p class="paper-summary">A large-scale analysis of how LLM adoption is changing linguistic patterns in academic papers and conference talks.</p>
 
-<div class="paper-links"><a href="https://arxiv.org/abs/2409.13686">Paper</a></div>
+<div class="paper-links"><a href="https://aclanthology.org/2025.findings-acl.987.pdf">Paper</a></div>
 
   </div>
 </div>
