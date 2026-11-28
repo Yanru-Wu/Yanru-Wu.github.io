@@ -12,7 +12,7 @@ redirect_from:
 
 Hi, I'm **Yanru Wu (吴彦儒)**, a senior undergraduate at Huazhong University of Science and Technology (HUST). I am currently a research intern in the [Computational Cognition, Vision, and Learning Lab](https://ccvl.jhu.edu/) at Johns Hopkins University, advised by [Prof. Alan Yuille](https://www.cs.jhu.edu/~ayuille1/) and Dr. Jieneng Chen. Previously, I worked with [Prof. Yue Wang](https://yuewang.xyz/) and Dr. Jiageng Mao in the [Physical Superintelligence Lab](https://psi-lab.ai/lab.html) at the University of Southern California, and with [Prof. Yao Wan](http://wanyao.me/) in [ONE Lab](https://oneslab.github.io/) at HUST.
 
-My research focuses on building **generalizable robot learning systems** that connect foundation models with physical feedback and policy adaptation. I am particularly interested in cross-platform robot learning, high-precision and contact-rich manipulation, and learning from visual, force/torque, and tactile signals.
+My research focuses on **robot foundation models and embodied agents** that integrate multimodal information (including vision, language, force/torque, and tactile signals) and generalize across tasks and robot platforms, with applications to long-horizon tasks and high-precision, contact-rich manipulation.
 
 <div class="quick-links">
   <a href="mailto:yanruwu1006@gmail.com">Email</a>
