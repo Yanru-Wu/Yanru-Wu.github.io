@@ -66,7 +66,7 @@ My research focuses on **robot foundation models and embodied agents** that inte
   </div>
   <div class="paper-box-text" markdown="1">
 
-## Interleaved Scene Graph for Interleaved Text-and-Image Generation Assessment
+## Interleaved Scene Graphs for Text-and-Image Generation Evaluation
 
 Dongping Chen\*, Ruoxi Chen\*, Shu Pu\*, Zhaoyi Liu\*, **Yanru Wu\***, Caixi Chen\*, Benlin Liu, Yue Huang, Yao Wan, Pan Zhou, Ranjay Krishna
 
@@ -75,7 +75,7 @@ Dongping Chen\*, Ruoxi Chen\*, Shu Pu\*, Zhaoyi Liu\*, **Yanru Wu\***, Caixi Che
 <p class="paper-summary">A benchmark centered on interleaved scene graphs for evaluating models that generate and reason across alternating text and images.</p>
 
 <div class="paper-links">
-  <a href="https://arxiv.org/abs/2411.17188">Paper</a>
+  <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/b9e0ceee9751ae8b5c6603c029e4ca42-Paper-Conference.pdf">Paper</a>
   <a href="https://interleave-eval.github.io/">Website</a>
   <a href="https://github.com/Dongping-Chen/ISG">Code</a>
 </div>
@@ -92,7 +92,7 @@ Dongping Chen\*, Ruoxi Chen\*, Shu Pu\*, Zhaoyi Liu\*, **Yanru Wu\***, Caixi Che
   </div>
   <div class="paper-box-text" markdown="1">
 
-## The Impact of Large Language Models in Academia: From Writing to Speaking
+## The Impact of Large Language Models in Academia: from Writing to Speaking
 
 Mingmeng Geng\*, Caixi Chen\*, **Yanru Wu\***, Yao Wan, Pan Zhou, Dongping Chen
 
