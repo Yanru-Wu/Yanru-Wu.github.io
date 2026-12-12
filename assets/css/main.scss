@@ -100,7 +100,13 @@
 }
 
 .paper-box--center-image .paper-box-image {
-    align-self: center;
+    position: relative;
+    align-self: stretch;
+    align-items: center;
+}
+
+.paper-box--center-image .paper-box-image > div {
+    position: static;
 }
 
 $scroll_offset : 2em;
