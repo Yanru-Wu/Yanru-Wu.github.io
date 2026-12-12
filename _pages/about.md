@@ -31,7 +31,7 @@ My research focuses on **robot foundation models and embodied agents** that inte
 
 # Publications
 
-<div class="paper-box">
+<div class="paper-box paper-box--center-image">
   <div class="paper-box-image">
     <div>
       <div class="badge">Ongoing Project</div>
@@ -109,7 +109,7 @@ Dongping Chen\*, Ruoxi Chen\*, Shu Pu\*, Zhaoyi Liu\*, **Yanru Wu\***, Caixi Che
   </div>
 </div>
 
-<div class="paper-box">
+<div class="paper-box paper-box--center-image">
   <div class="paper-box-image">
     <div>
       <div class="badge">ACL 2025 Findings</div>

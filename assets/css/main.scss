@@ -99,6 +99,10 @@
 
 }
 
+.paper-box--center-image .paper-box-image {
+    align-self: center;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
