@@ -34,6 +34,32 @@ My research focuses on **robot foundation models and embodied agents** that inte
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
+      <div class="badge">Ongoing Project</div>
+      <a href="images/contact-code.png" target="_blank" rel="noopener noreferrer">
+        <img src="images/contact-code.png" alt="Contact Code uses physical execution evidence to diagnose insertion failure, validate a local program repair, and retry successfully" width="100%">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+## Contact Code: A Typed Program Interface for Measurable and Repairable Contact-Rich Manipulation
+
+**Yanru Wu**, Zizhe Zhang, Qi Chen, Haimin Hu, Alan Yuille, Jieneng Chen
+
+<div class="paper-venue">Ongoing project. Preliminary results accepted to the CoRL 2026 Workshop on Agentic Robotics.</div>
+
+<p class="paper-summary">A typed program interface that uses robot motion, force/torque, and tactile evidence to guide contact execution, recovery, and validated stage-local program repair.</p>
+
+<div class="paper-links">
+  <a href="https://openreview.net/forum?id=78L8T5nsLM">Paper</a>
+</div>
+
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
       <div class="badge">Under Review</div>
       <img src="images/method.png" alt="Overview of Large Reward Models" width="100%">
     </div>
